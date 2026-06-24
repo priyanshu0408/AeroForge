@@ -37,8 +37,8 @@ const XIcon = () => (
 /* ── Footer Section ─────────────────────────────────────────── */
 export function FooterSection() {
   const quickLinks = [
-    { label: "The Hero Group", href: "#" },
-    { label: "Rockman Industries", href: "#" },
+    { label: "The AeroForge Group", href: "#" },
+    { label: "AeroForge Industries", href: "#" },
     { label: "Careers", href: "#" },
     { label: "CSR", href: "#" },
   ]
@@ -127,9 +127,9 @@ export function FooterSection() {
             <h4 className="text-foreground font-semibold uppercase tracking-[0.2em] text-xs mb-3">
               Contact Us
             </h4>
-            <p className="text-foreground font-semibold text-sm">Rockman Industries Ltd.</p>
+            <p className="text-foreground font-semibold text-sm">AeroForge Industries Ltd.</p>
             <p className="text-muted text-sm leading-relaxed">
-              Rockman Industries Ltd 9th Floor,
+              AeroForge Industries Ltd 9th Floor,
               <br />Unit 3&4, Emaar Capital Tower – 2
               <br />Sec. 26, Sikanderpur Ghosi, M G
               <br />Road, Gurugram – 122002
@@ -142,8 +142,8 @@ export function FooterSection() {
             </p>
             <p className="text-muted text-sm">
               Email:{" "}
-              <a href="mailto:corporate@rockman.in" className="hover:text-accent-orange transition-colors duration-300">
-                corporate@rockman.in
+              <a href="mailto:corporate@aeroforge.in" className="hover:text-accent-orange transition-colors duration-300">
+                corporate@aeroforge.in
               </a>
             </p>
           </div>
@@ -153,7 +153,7 @@ export function FooterSection() {
             <h4 className="text-foreground font-semibold uppercase tracking-[0.2em] text-xs mb-3">
               Registered Office
             </h4>
-            <p className="text-foreground font-semibold text-sm">Rockman Industries Ltd.</p>
+            <p className="text-foreground font-semibold text-sm">AeroForge Industries Ltd.</p>
             <p className="text-muted text-sm leading-relaxed">
               A -7, Focal Point, Phase V,
               <br />Ludhiana, Punjab-141010.
@@ -179,57 +179,10 @@ export function FooterSection() {
 
         {/* ── Bottom Bar ──────────────────────────────────────── */}
         <div className="flex flex-col md:flex-row justify-between items-center pt-8 border-t border-accent-metal/10 text-xs text-muted/60">
-          <p>© {new Date().getFullYear()} Rockman Industries. All rights reserved.</p>
+          <p>© {new Date().getFullYear()} AeroForge Industries. All rights reserved.</p>
           <div className="flex gap-6 mt-4 md:mt-0">
             <a href="#" className="hover:text-foreground transition-colors">Privacy Policy</a>
             <a href="#" className="hover:text-foreground transition-colors">Terms of Service</a>
-          </div>
-        </div>
-
-        {/* SITE CREDITS */}
-        <div className="mt-5 flex justify-end">
-          <div className="inline-flex items-center gap-2 rounded-lg border border-foreground/15 bg-foreground/5 px-3 py-2 transition-all duration-300 hover:bg-foreground/10">
-
-            <a
-              href="https://fabulousmedia.in/"
-              target="_blank"
-              rel="noopener noreferrer"
-              className="opacity-90 hover:opacity-100 transition-opacity"
-              aria-label="FabulousMedia"
-            >
-              <img
-                src="/fabulous-logo.png"
-                alt="FabulousMedia"
-                className="h-3 w-auto fab-logo-dark"
-              />
-              <img
-                src="/fabulous-logo-light-mode.png"
-                alt="FabulousMedia"
-                className="h-3 w-auto fab-logo-light"
-              />
-            </a>
-
-            <span className="h-3 w-px bg-foreground/20" />
-
-            <a
-              href="https://gocommercially.com/"
-              target="_blank"
-              rel="noopener noreferrer"
-              className="opacity-90 hover:opacity-100 transition-opacity"
-              aria-label="GoCommercially"
-            >
-              <img
-                src="/go_tm logo white.png"
-                alt="GoCommercially"
-                className="h-3 w-auto gc-logo-dark"
-              />
-              <img
-                src="/go_tm logo black.png"
-                alt="GoCommercially"
-                className="h-3 w-auto gc-logo-light"
-              />
-            </a>
-
           </div>
         </div>
       </div>

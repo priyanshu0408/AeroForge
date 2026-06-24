@@ -20,8 +20,8 @@ const geistMono = Geist_Mono({
 });
 
 export const metadata: Metadata = {
-  title: "Rockman Industries | Engineering the Future",
-  description: "Industry leading aluminium manufacturer shaping the future of automotive.",
+  title: "AeroForge Industries | Engineering the Future",
+  description: "Industry leading engineering and manufacturing partner shaping the future of mobility.",
 };
 
 export default function RootLayout({

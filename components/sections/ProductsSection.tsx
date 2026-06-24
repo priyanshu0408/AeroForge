@@ -1,7 +1,6 @@
 "use client"
 
 import { useState } from "react"
-import Image from "next/image"
 import { motion, AnimatePresence } from "framer-motion"
 
 interface ProductItem {
@@ -30,7 +29,7 @@ const PRODUCTS_DATA: ProductItem[] = [
       material: "A356.2 Aluminium Alloy",
       applications: "Motorcycles, Scooters, Passenger Electric Vehicles"
     },
-    imagePlaceholder: "alloy_wheels.png"
+    imagePlaceholder: "alloy_wheels.png?v=2"
   },
   {
     id: "02",
@@ -43,7 +42,7 @@ const PRODUCTS_DATA: ProductItem[] = [
       material: "High-Tensile Carbon Steel Alloys",
       applications: "Two-Wheeler Transmission, Industrial Assemblies"
     },
-    imagePlaceholder: "drive_chain.png"
+    imagePlaceholder: "drive_chain.png?v=2"
   },
   {
     id: "03",
@@ -56,7 +55,7 @@ const PRODUCTS_DATA: ProductItem[] = [
       material: "High-Grade Virgin & Recycled Aluminium",
       applications: "Automotive Engines, Structural Sub-Frames"
     },
-    imagePlaceholder: "Aluminium-Casting.png"
+    imagePlaceholder: "Aluminium-Casting.png?v=2"
   },
   {
     id: "04",
@@ -69,20 +68,20 @@ const PRODUCTS_DATA: ProductItem[] = [
       material: "Semi-Metallic Friction Alloys & Cast Aluminium",
       applications: "Two-Wheeler Disc Brake Systems"
     },
-    imagePlaceholder: "breaking_components.png"
+    imagePlaceholder: "breaking_components.png?v=2"
   },
   {
     id: "05",
     name: "Advanced Composites",
     category: "LIGHTWEIGHT_DIVISION",
-    description: "Through Rockman Advanced Composites (RAC), we design and fabricate high-strength, ultra-lightweight carbon fibre structures.",
+    description: "Through AeroForge Advanced Composites (AAC), we design and fabricate high-strength, ultra-lightweight carbon fibre structures.",
     specs: {
       capacity: "Custom Aerospace & EV Prototypes",
       process: "Autoclave Moulding & Resin Transfer Moulding (RTM)",
       material: "Prepreg Carbon Fibre / Epoxy Matrix",
       applications: "Aerospace, Defense, EV Panels, High-End Motorsports"
     },
-    imagePlaceholder: "advance-composites.png"
+    imagePlaceholder: "advance-composites.png?v=2"
   }
 ]
 
@@ -196,19 +195,16 @@ export function ProductsSection() {
                   <div className="absolute inset-0 bg-[linear-gradient(to_right,#ffffff03_1px,transparent_1px),linear-gradient(to_bottom,#ffffff03_1px,transparent_1px)] bg-[size:16px_16px] pointer-events-none z-10" />
 
                   {/* Actual product image */}
-                  <Image
-                    src={`/clients/${activeProduct.imagePlaceholder}`}
+                  <img
+                    src={`/${activeProduct.imagePlaceholder}`}
                     alt={activeProduct.name}
-                    fill
-                    className="object-cover opacity-75 group-hover:opacity-100 group-hover:scale-105 transition-all duration-700 z-0"
-                    sizes="(max-width: 768px) 100vw, 50vw"
-                    priority
+                    className="absolute inset-0 w-full h-full object-cover opacity-75 group-hover:opacity-100 group-hover:scale-105 transition-all duration-700 z-0"
                   />
 
                   {/* High-tech telemetry overlay tag */}
                   <div className="absolute bottom-4 left-4 z-20 px-2 py-0.5 bg-black/85 backdrop-blur-md rounded border border-accent-metal/15 text-[8px] font-mono text-accent-orange tracking-widest uppercase flex items-center gap-1.5">
                     <span className="w-1.5 h-1.5 rounded-full bg-accent-orange animate-ping" />
-                    <span>SYS_IMG // {activeProduct.imagePlaceholder}</span>
+                    <span>SYS_IMG // {activeProduct.imagePlaceholder.split('?')[0]}</span>
                   </div>
                 </div>
 

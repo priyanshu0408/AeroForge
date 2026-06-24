@@ -33,7 +33,7 @@ export function AboutSection() {
     {
       num: "04",
       title: "Learning Organization",
-      desc: "Rockman empowers employees with the liberty to think, question existing systems, and drive continuous improvement."
+      desc: "AeroForge empowers employees with the liberty to think, question existing systems, and drive continuous improvement."
     }
   ]
 
@@ -91,10 +91,10 @@ export function AboutSection() {
               {/* Story Paragraphs */}
               <div className="flex flex-col gap-8">
                 <p className="text-xl md:text-2xl font-light text-foreground/90 leading-relaxed text-balance">
-                  For over six decades, Rockman Industries has built large-scale manufacturing capabilities across alloy wheels, auto chains, aluminium die-casting, and advanced composites for leading automotive brands.
+                  For over six decades, AeroForge Industries has built large-scale manufacturing capabilities across alloy wheels, auto chains, aluminium die-casting, and advanced composites for leading automotive brands.
                 </p>
                 <p className="text-lg md:text-xl font-light text-muted leading-relaxed text-balance">
-                  With multiple facilities across India and advanced testing infrastructure, we focus on precision engineering, dependable quality, and high-performance manufacturing. Through Rockman Advanced Composites, we also deliver lightweight carbon fibre solutions for automotive, EV, aerospace, and industrial applications.
+                  With multiple facilities across India and advanced testing infrastructure, we focus on precision engineering, dependable quality, and high-performance manufacturing. Through AeroForge Advanced Composites, we also deliver lightweight carbon fibre solutions for automotive, EV, aerospace, and industrial applications.
                 </p>
               </div>
 
